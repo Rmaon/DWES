@@ -1,0 +1,15 @@
+### Ejercicio 1 - Laravel
+GET http://localhost:8000/api/users
+
+POST http://localhost:8000/api/users
+Content-Type: application/json  
+
+{
+    "name": "Juan Perez",
+    "email": ""
+}
+
+### Ejercicio 2 - Laravel
+GET http://localhost:8069/api/monedillas/87.34
+
+

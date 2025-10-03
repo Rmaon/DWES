@@ -1,0 +1,24 @@
+### Ejercicio 1 - Laravel
+GET http://localhost:8000/api/users
+
+POST http://localhost:8000/api/users
+Content-Type: application/json
+
+{
+    "name": "Juan Perez",
+    "email": ""
+}
+
+### Ejercicio contador
+
+GET http://localhost:8069/api/contador/holaa/a
+
+### Ejercicio Cesar
+GET http://localhost:8069/api/cesar/zorrilla0691235
+
+### Ejercicio contar palabras
+GET http://localhost:8069/api/contarPalabras/hola que tal
+
+
+### Ejercicio palindromos
+GET http://localhost:8069/api/palindromer/anitalavalatina
