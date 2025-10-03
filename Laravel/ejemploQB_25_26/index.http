@@ -1,0 +1,29 @@
+### ejemploQB_25_26
+
+GET http://localhost:8000/api/users
+
+POST http://localhost:8000/api/users
+Content-Type: application/json
+
+{
+    "name": "Ramoneitor",
+    "email": ""
+}
+
+### ejrcicio 2
+
+GET http://localhost:8069/api/listar
+
+### ejercicio 3
+GET http://localhost:8069/api/listar2
+
+### ejercicio 4
+GET http://localhost:8069/api/listar3
+### Ejemplo 5
+GET http://localhost:8069/api/listar4
+
+### Ejemplo 6
+GET http://localhost:8069/api/listar5
+
+### Ejemplo 7
+GET http://localhost:8069/api/listar6

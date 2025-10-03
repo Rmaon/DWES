@@ -1,0 +1,15 @@
+### ejercicio 1
+
+GET http://localhost:8000/api/users
+
+POST http://localhost:8000/api/users
+Content-Type: application/json
+
+{
+    "name": "Ramoneitor",
+    "email": ""
+}
+
+### Ejercicio get
+
+GET http://localhost:8069/api/getUser

@@ -37,13 +37,12 @@ class controleitorCesar extends Controller
 
         return response() -> json(
             ['cadenaOG' => $cadenaOriginal,
-            'N Palabras' => $palabras]
+            'N Palabras' => $cantidad]
         );
     }
 
     public function palindromer($cadena)
     {
-
 
         if (!preg_match('/^[a-zA-Z\s]+$/', $cadena)) {
             return response()->json([
