@@ -1,0 +1,11 @@
+### get user
+
+http://localhost:8069/api/users/
+
+### user por id
+
+http://localhost:8069/api/user/12
+
+### ADMIN CON PREFIJO user por id
+
+http://localhost:8069/api/admin/user/12
